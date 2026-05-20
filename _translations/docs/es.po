@@ -3756,7 +3756,7 @@ msgstr "Q4 2023"
 
 #: about/release_policy.rst:84
 msgid "|unstable| *Alpha.* Current focus of development (unstable)."
-msgstr "|unstable| *Alfa..* Enfoque actual del desarrollo (inestable)."
+msgstr "|unstable| *Alfa.* Enfoque actual del desarrollo (inestable)."
 
 #: about/release_policy.rst:90
 msgid "unstable"
@@ -5542,21 +5542,20 @@ msgstr ""
 #: contributing/building_the_documentation.rst:14
 msgid "`Overview of the Rebel Documentation build process`_"
 msgstr ""
-"`Descripción general del proceso de compilación de la Documentación de "
-"Rebel`_"
+"`Overview of the Rebel Documentation build process`_"
 
 #: contributing/building_the_documentation.rst:15
 msgid "`Preparing your system for building Rebel Documentation locally`_"
 msgstr ""
-"`Preparando tu sistema para generar la documentación de Rebel localmente`_"
+"`Preparing your system for building Rebel Documentation locally`_"
 
 #: contributing/building_the_documentation.rst:16
 msgid "`Building and viewing Rebel Documentation locally`_"
-msgstr "`Creación y visualización de la documentación de Rebel localmente`_"
+msgstr "`Building and viewing Rebel Documentation locally`_"
 
 #: contributing/building_the_documentation.rst:17
 msgid "`Known issues and troubleshooting`_"
-msgstr "`Incidencias conocidas y soluciones`_"
+msgstr "`Known issues and troubleshooting`_"
 
 #: contributing/building_the_documentation.rst:20
 msgid "Overview of the Rebel Documentation build process"
@@ -5649,27 +5648,27 @@ msgstr ""
 
 #: contributing/building_the_documentation.rst:51
 msgid "`Create a local copy of the Rebel Documentation repository`_"
-msgstr "`Crea una copia local del repositorio de documentación de Rebel`_"
+msgstr "`Create a local copy of the Rebel Documentation repository`_"
 
 #: contributing/building_the_documentation.rst:52
 msgid "`Install Python3 and Pip3`_"
-msgstr "`Instala Python3 y Pip3`_"
+msgstr "`Install Python3 and Pip3`_"
 
 #: contributing/building_the_documentation.rst:53
 msgid "`Install Sphinx`_"
-msgstr "`Instalar Sphinx`_"
+msgstr "`Install Sphinx`_"
 
 #: contributing/building_the_documentation.rst:54
 msgid "`Install Python virtual environments`_"
-msgstr "`Instalar entorno virtual de Python`_"
+msgstr "`Install Python virtual environments`_"
 
 #: contributing/building_the_documentation.rst:55
 msgid "`Create a Python virtual environment`_"
-msgstr "`Crea un entorno virtual en Python`_"
+msgstr "`Create a Python virtual environment`_"
 
 #: contributing/building_the_documentation.rst:56
 msgid "`Install all the Rebel Documentation requirements`_"
-msgstr "`Instala todos los requisitos de la Documentación de Rebel`_"
+msgstr "`Install all the Rebel Documentation requirements`_"
 
 #: contributing/building_the_documentation.rst:59
 msgid "Create a local copy of the Rebel Documentation repository"
@@ -10224,23 +10223,23 @@ msgstr "Para compilar Rebel Engine para Android, necesitarás:"
 
 #: development/compiling/build_for_android.rst:13
 msgid "`Install the required software`_"
-msgstr "`Instalar el software requerido`_"
+msgstr "`Install the required software`_"
 
 #: development/compiling/build_for_android.rst:14
 msgid "`Configure the build environment`_"
-msgstr "`Configurar el entorno de compilación`_"
+msgstr "`Configure the build environment`_"
 
 #: development/compiling/build_for_android.rst:15
 msgid "`Compile Rebel Engine for Android`_"
-msgstr "`Compilar Rebel Engine para Android`_"
+msgstr "`Compile Rebel Engine for Android`_"
 
 #: development/compiling/build_for_android.rst:16
 msgid "`Create the Rebel Engine Android templates`_"
-msgstr "`Crear las plantillas de Rebel Engine Android`_"
+msgstr "`Create the Rebel Engine Android templates`_"
 
 #: development/compiling/build_for_android.rst:17
 msgid "`Apply the templates`_"
-msgstr "`Aplicar las plantillas`_"
+msgstr "`Apply the templates`_"
 
 #: development/compiling/build_for_android.rst:20
 msgid "Install the required software"
@@ -10610,11 +10609,11 @@ msgstr ""
 #: development/compiling/build_for_android.rst:228
 msgid "`Apply Rebel Engine Android templates to all games`_"
 msgstr ""
-"`Aplicar las plantillas de Rebel Engine para Android a todos los juegos`_"
+"`Apply Rebel Engine Android templates to all games`_"
 
 #: development/compiling/build_for_android.rst:229
 msgid "`Apply Rebel Engine Android templates to a single game`_"
-msgstr "`Aplicar plantillas de Rebel Engine para Android a un solo juego`_"
+msgstr "`Apply Rebel Engine Android templates to a single game`_"
 
 #: development/compiling/build_for_android.rst:232
 msgid "Apply Rebel Engine Android templates to all games"
@@ -12015,7 +12014,7 @@ msgstr "**Arch Linux**"
 
 #: development/compiling/compiling_for_windows.rst:197
 msgid "Install `mingw-w64-gcc from the AUR`_."
-msgstr "Instala `mingw-w64-gcc desde el AUR`_."
+msgstr "Instala `mingw-w64-gcc from the AUR`_."
 
 #: development/compiling/compiling_for_windows.rst:199
 #: development/compiling/compiling_for_x11.rst:51
@@ -48570,7 +48569,7 @@ msgstr ""
 msgid ""
 "Click on \"Add track\" (|Add track|) on the animation panel's track controls."
 msgstr ""
-"Haz clic en \"Añadir pista\" (|Añadir pista|) en los controles de pista del "
+"Haz clic en \"Añadir pista\" (|Add track|) en los controles de pista del "
 "panel de animación."
 
 #: tutorials/animation/introduction.rst:380
@@ -75300,7 +75299,7 @@ msgid ""
 msgstr ""
 "A continuación se explican las diferencias de redes de alto y bajo nivel en "
 "Rebel Engine, así como algunos aspectos fundamentales. Si deseas saltar de "
-"cabeza y agregar redes a tus primeros nodos, salta a `Inicializando la red`_ "
+"cabeza y agregar redes a tus primeros nodos, salta a `Initializing the network`_ "
 "a continuación. ¡Pero asegúrate de leer el resto más tarde!"
 
 #: tutorials/networking/high_level_multiplayer.rst:9
@@ -89053,7 +89052,7 @@ msgid ""
 msgstr ""
 "Una vez hecho esto, el complemento ya debería estar disponible en la lista "
 "de complementos en **Configuración del proyecto**, así que actívelo como se "
-"explica en `Verificación de los resultados`_."
+"explica en `Checking the results`_."
 
 #: tutorials/plugins/editor/making_plugins.rst:247
 msgid "Then try it out by adding your new node:"
@@ -98536,7 +98535,7 @@ msgstr "precarga"
 
 #: tutorials/scripting/gdscript/gdscript_basics.rst:195
 msgid "Preloads a class or variable. See `Classes as resources`_."
-msgstr "Precarga una clase o variable. Ver `Clases como recursos`_."
+msgstr "Precarga una clase o variable. Ver `Classes as resources`_."
 
 #: tutorials/scripting/gdscript/gdscript_basics.rst:197
 msgid "yield"
@@ -98544,7 +98543,7 @@ msgstr "yield"
 
 #: tutorials/scripting/gdscript/gdscript_basics.rst:197
 msgid "Coroutine support. See `Coroutines with yield`_."
-msgstr "Soporte de corrutinas. Ver `Corrutinas con yield`_."
+msgstr "Soporte de corrutinas. Ver `Coroutines with yield`_."
 
 #: tutorials/scripting/gdscript/gdscript_basics.rst:199
 msgid "assert"
@@ -98556,7 +98555,7 @@ msgid ""
 "`Assert keyword`_."
 msgstr ""
 "Afirma una condición, registra un error si falla. Ignorado en builds que no "
-"son de depuración. Ver `Palabra clave Assert`_."
+"son de depuración. Ver `Assert keyword`_."
 
 #: tutorials/scripting/gdscript/gdscript_basics.rst:201
 msgid "remote"
@@ -101161,8 +101160,8 @@ msgid ""
 msgstr ""
 "Las cadenas de formato pueden contener múltiples variables. En cuyo caso, "
 "los valores son manejados en forma de array, un valor por variable (a menos "
-"que se utilice un especificador de formato con un ``*``, ver `Rellenador "
-"Dinamico`_):"
+"que se utilice un especificador de formato con un ``*``, ver `dynamic "
+"padding`_):"
 
 #: tutorials/scripting/gdscript/gdscript_format_string.rst:83
 msgid ""
@@ -101332,7 +101331,7 @@ msgid ""
 "precision after ``.``, see `dynamic padding`_."
 msgstr ""
 "**Relleno dinámico**, espera un parámetro entero adicional para especificar "
-"el relleno o precisión después ``.``, de ver `relleno dinámico`_."
+"el relleno o precisión después ``.``, de ver `dynamic padding`_.."
 
 #: tutorials/scripting/gdscript/gdscript_format_string.rst:149
 msgid "Padding"
@@ -106805,7 +106804,7 @@ msgid ""
 "An ArrayMesh is a tool that allows you to easily construct a Mesh from "
 "Arrays for vertices, normals, colors, etc."
 msgstr ""
-"Coloca una malla dentro de MeshInstance :ref:`ArrayMesh <clase_ArrayMesh>`. "
+"Coloca una malla dentro de MeshInstance :ref:`ArrayMesh <class_ArrayMesh>`. "
 "Un ArrayMesh es una herramienta que permite construir fácilmente un Array de "
 "Mallas para vértices, normales, colores, etc."
 
@@ -115318,7 +115317,7 @@ msgid ""
 msgstr ""
 "Hace que {texto} haga referencia a <url> (subrayado y pulsable). **Debe ser "
 "manejado con la señal \"meta_clicked\" para tener efecto.** Consulte "
-"`Manipular [url] pulsaciones de lengüeta`_."
+"`Handling [url] tag clicks`_."
 
 #: tutorials/ui/bbcode_in_richtextlabel.rst:79
 msgid "**image**"
@@ -118108,7 +118107,7 @@ msgid ""
 "write code that makes any :ref:`RigidBody <class_RigidBody>` node within it "
 "not able to sleep, therefore allowing the VR controller to grab it."
 msgstr ""
-"Un gran nodo :ref:`Area <clase_Area>` llamado ``SleepArea`` se usa para "
+"Un gran nodo :ref:`Area <class_Area>` llamado ``SleepArea`` se usa para "
 "deshabilitar el dormir para cualquier nodo de RigidBody dentro de su "
 ":ref:`ColisionShape <class_CollisionShape>`, simple llamado "
 "``ColisionShape``. Esto es necesario porque si un nodo :ref:`RigidBody "
@@ -121311,7 +121310,7 @@ msgid ""
 "blast radius for the bomb."
 msgstr ""
 "Entonces tenemos un nodo :ref:`Area <class_Area>` simplemente llamado "
-"``Area`` que tiene un gran :ref:`ColisiónShape <class_ColisiónShape>` como "
+"``Area`` que tiene un gran :ref:`CollisionShape <class_CollisionShape>` como "
 "tu hijo. Usaremos este nodo :ref:`Area <class_Area>` para afectar cualquier "
 "cosa dentro de él cuando la bomba explote. Esencialmente, este nodo :ref:"
 "`Area <class_Area>` será el radio de explosión de la bomba."
