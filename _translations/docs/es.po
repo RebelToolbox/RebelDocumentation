@@ -3756,7 +3756,7 @@ msgstr "Q4 2023"
 
 #: about/release_policy.rst:84
 msgid "|unstable| *Alpha.* Current focus of development (unstable)."
-msgstr "|unstable| *Alfa..* Enfoque actual del desarrollo (inestable)."
+msgstr "|unstable| *Alfa.* Enfoque actual del desarrollo (inestable)."
 
 #: about/release_policy.rst:90
 msgid "unstable"
@@ -48570,7 +48570,7 @@ msgstr ""
 msgid ""
 "Click on \"Add track\" (|Add track|) on the animation panel's track controls."
 msgstr ""
-"Haz clic en \"Añadir pista\" (|Añadir pista|) en los controles de pista del "
+"Haz clic en \"Añadir pista\" (|Add track|) en los controles de pista del "
 "panel de animación."
 
 #: tutorials/animation/introduction.rst:380
