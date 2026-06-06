@@ -1373,7 +1373,7 @@ msgstr ""
 "El primer lugar para comenzar es el de `incidencias <https://github.com/"
 "RebelToolbox/RebelEngine/issues>`__. Encuentra una incidencia que te suene "
 "familiar, entonces proceda a la guía de `Como contribuir <https://github.com/"
-"RebelToolbox/RebelEngine/blob/main/CONTRIBUTING.md>`_ la guía te enseña como "
+"RebelToolbox/RebelEngine/blob/main/CONTRIBUTING.md>`__ la guía te enseña como "
 "hacer una bifurcación, modificar y enviar un “Pull Request (PR)” con tus "
 "cambios."
 
@@ -4547,7 +4547,7 @@ msgid ""
 msgstr ""
 "¡Siempre escribe primero ejemplos de código en GDScript! Puedes utilizar "
 "esta `herramienta experimental de traducción de código <https://github.com/"
-"HaSa1002/codetranslator>`_ para acelerar tu flujo de trabajo."
+"HaSa1002/codetranslator>`__ para acelerar tu flujo de trabajo."
 
 #: contributing/api_writing_guidelines.rst:193
 msgid "The above will display as:"
@@ -8615,7 +8615,7 @@ msgstr ""
 "A continuación, puedes *clonar* tu bifurcación (fork), es decir, crear una "
 "copia local del repositorio en línea (en la terminología de Git, el *origin "
 "remote*). Si aún no lo has hecho, descarga Git desde `su sitio web <https://"
-"git-scm.com>`_ si estás usando Windows o macOS, o instálalo a través de tu "
+"git-scm.com>`__ si estás usando Windows o macOS, o instálalo a través de tu "
 "gestor de paquetes si estás usando Linux."
 
 #: contributing/pr_workflow.rst:88
