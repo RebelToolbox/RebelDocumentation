@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Rebel Documentation 1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/RebelToolbox/RebelDocumentation\n"
 "POT-Creation-Date: 2026-11-14 04:29+0000\n"
-"PO-Revision-Date: 2026-11-26 20:20+0000\n"
+"PO-Revision-Date: 2026-12-02 22:51+0000\n"
 "Last-Translator: fserrador <fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/rebel-toolbox/"
 "rebel-documentation/es/>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: about/complying_with_licenses.rst:2
 msgid "Complying with licenses"
@@ -1575,7 +1575,6 @@ msgstr ""
 "Engine."
 
 #: about/faq.rst:440
-#, fuzzy
 msgid ""
 "This custom UI toolkit :ref:`can't be used as a library <about/faq:Is it "
 "possible to use Rebel Engine as a library?>`, but you can still :ref:`use "
@@ -1585,8 +1584,8 @@ msgstr ""
 "Este kit de herramientas de interfaz de usuario :ref:`no puede usarse como "
 "biblioteca <about/faq:Is it possible to use Rebel Engine as a library?>`, "
 "pero sí puedes :ref:`utilizar Rebel Engine para crear aplicaciones que no "
-"son juegos mediante el uso del editor <about/faq:¿Es posible utilizar Rebel "
-"Engine para crear applications distintas del juego?>`"
+"son juegos mediante el uso del editor <about/faq:Is it possible to use Rebel "
+"Engine to create non-game applications?>`"
 
 #: about/faq.rst:445
 msgid "Why does Rebel Engine not use STL (Standard Template Library)?"
@@ -2537,22 +2536,20 @@ msgstr ""
 "Mallas integradas: cubo, cilindro / cono, (hemi) esfera, prisma, plano, quad."
 
 #: about/list_of_features.rst:285
-#, fuzzy
 msgid ""
 "Tools for :doc:`procedural geometry generation </tutorials/3d/"
 "procedural_geometry/index>`."
 msgstr ""
-"Herramientas para :ref:`generación de geometría procedural "
-"<doc_procedural_geometry>`."
+"Herramientas para :doc:`generación </tutorials/3d/procedural_geometry/index>"
+"` de geometría procedural."
 
 #: about/list_of_features.rst:286
-#, fuzzy
 msgid ""
 ":doc:`Constructive solid geometry </tutorials/3d/csg_tools>` (intended for "
 "prototyping)."
 msgstr ""
-": ref:`Geometría sólida constructiva <doc_csg_tools>` (destinado a la "
-"creación de prototipos)."
+":doc:`Geometría sólida constructiva </tutorials/3d/csg_tools>` (destinado a "
+"la creación de prototipos)."
 
 #: about/list_of_features.rst:287
 msgid "Path3D node to represent a path in 3D space."
@@ -2619,13 +2616,12 @@ msgid "*3D:* Custom vertex, fragment, light, and sky shaders."
 msgstr "*3D:* Sombreadores personalizados de vértice, fragmento, luz y cielo."
 
 #: about/list_of_features.rst:320
-#, fuzzy
 msgid ""
 "Text-based shaders using a :doc:`shader language inspired by GLSL </"
 "tutorials/shaders/shader_reference/shading_language>`."
 msgstr ""
-"Sombreadores basados en texto que usan un :ref:`lenguaje de sombreado "
-"inspirado en GLSL <doc_shading_language>`."
+"Sombreadores basados en texto utilizando :doc:`lenguaje de sombreado "
+"inspirado en GLSL </tutorials/shaders/shader_reference/shading_language>`."
 
 #: about/list_of_features.rst:321
 msgid "Visual shader editor."
@@ -2655,13 +2651,12 @@ msgid "Signals and groups for communicating between scripts."
 msgstr "Señales y grupos para la comunicación entre scripts."
 
 #: about/list_of_features.rst:332
-#, fuzzy
 msgid ""
 "Support for :doc:`cross-language scripting </tutorials/scripting/"
 "cross_language_scripting>`."
 msgstr ""
-"Soporte para :ref:`scripting en varios idiomas "
-"<doc_cross_language_scripting>`."
+"Asistencia para :doc:`scripting en cruce de idiomas </tutorials/scripting/"
+"cross_language_scripting>`."
 
 #: about/list_of_features.rst:333
 msgid ""
@@ -2675,14 +2670,14 @@ msgid ":ref:`GDScript: <toc-learn-scripting-gdscript>`"
 msgstr ":ref:`GDScript: <toc-learn-scripting-gdscript>`"
 
 #: about/list_of_features.rst:337
-#, fuzzy
 msgid ""
 ":doc:`High-level interpreted language </tutorials/scripting/gdscript/"
 "gdscript_basics>` with :doc:`optional static typing </tutorials/scripting/"
 "gdscript/static_typing>`."
 msgstr ""
-":ref:`Lenguaje interpretado de alto nivel <doc_gdscript>` con :ref: `tipado "
-"estático opcional <doc_gdscript_static_typing>`."
+":doc:`Lenguaje interpretado de alto nivel </tutorials/scripting/gdscript/"
+"gdscript_basics>` con :doc:`tipado estático opcional </tutorials/scripting/"
+"gdscript/static_typing>`."
 
 #: about/list_of_features.rst:339
 msgid "Syntax inspired by Python."
@@ -2693,13 +2688,13 @@ msgid "Syntax highlighting is provided on GitHub."
 msgstr "El resaltado de sintaxis se proporciona en GitHub."
 
 #: about/list_of_features.rst:341
-#, fuzzy
 msgid ""
 ":doc:`Use threads </tutorials/performance/threads/using_multiple_threads>` "
 "to perform asynchronous actions or make use of multiple processor cores."
 msgstr ""
-":ref:`Use hilos <doc_using_multiple_threads>` para realizar acciones "
-"asincrónicas o hacer uso de múltiples núcleos de procesador."
+":doc:`Emplear hilos </tutorials/performance/threads/using_multiple_threads>` "
+"para realizar acciones asíncronas o hacer uso de múltiples núcleos de "
+"procesador."
 
 #: about/list_of_features.rst:344
 msgid ":ref:`C#: <toc-learn-scripting-C#>`"
@@ -2735,13 +2730,12 @@ msgid ":ref:`VisualScript: <toc-learn-scripting-visual_script>`"
 msgstr ":ref:`VisualScript: <toc-learn-scripting-visual_script>`"
 
 #: about/list_of_features.rst:356
-#, fuzzy
 msgid ""
 ":doc:`Graph-based visual scripting language </tutorials/scripting/"
 "visual_script/what_is_visual_scripting>`."
 msgstr ""
-":ref:`Lenguaje de scripting visual basado en gráficos "
-"<doc_what_is_visual_script>`."
+":doc:`Lenguaje de scripting visual basado en gráficos </tutorials/scripting/"
+"visual_script/what_is_visual_scripting>`"
 
 #: about/list_of_features.rst:357
 msgid ""
@@ -2763,7 +2757,6 @@ msgstr ""
 ":ref:`que pruebes GDScript <toc-learn-scripting-gdscript>` en su lugar."
 
 #: about/list_of_features.rst:363
-#, fuzzy
 msgid "**GDNative (C, C++, Rust, D, …):**"
 msgstr "**GDNative (C, C ++, Rust, D, ...):**"
 
@@ -2810,13 +2803,12 @@ msgid "Optional Doppler effect in 2D and 3D."
 msgstr "Effecto doppler 2D y 3D opcional."
 
 #: about/list_of_features.rst:384
-#, fuzzy
 msgid ""
 "Support for re-routable :doc:`audio buses </tutorials/audio/audio_buses>` "
 "and effects with dozens of effects included."
 msgstr ""
-"Soporte para redireccionamiento :ref:`audio buses <doc_audio_buses>` y "
-"efectos con docenas de efectos incluidos."
+"Asistencia para re‐enrutado :doc:`buses de audio </tutorials/audio/"
+"audio_buses>` y efectos con docenas de efectos incluidos."
 
 #: about/list_of_features.rst:386
 msgid ""
@@ -2863,22 +2855,21 @@ msgid "Import"
 msgstr "Importar"
 
 #: about/list_of_features.rst:401
-#, fuzzy
 msgid ""
 "Support for :doc:`custom import plugins </tutorials/plugins/editor/"
 "import_plugins>`."
 msgstr ""
-"Soporte para :ref:`plugins de importación personalizados "
-"<doc_import_plugins>`."
+"Asistencia para :doc:`plugins de importación personalizados </tutorials/"
+"plugins/editor/import_plugins>`."
 
 #: about/list_of_features.rst:403
 msgid "**Formats:**"
 msgstr "**Formatos:**"
 
 #: about/list_of_features.rst:405
-#, fuzzy
 msgid "*Images:* See :doc:`/tutorials/assets_pipeline/importing_images`."
-msgstr "*Imágenes:* Ver :ref:`doc_import_images`."
+msgstr ""
+"*Imágenes:* Consulte :doc:`/tutorials/assets_pipeline/importing_images`."
 
 #: about/list_of_features.rst:406
 msgid "*Audio:*"
@@ -3010,15 +3001,12 @@ msgid "A* algorithm in 2D and 3D."
 msgstr "Algoritmo A estrella en 2D y 3D."
 
 #: about/list_of_features.rst:448
-#, fuzzy
 msgid "Navigation meshes."
-msgstr "NavigationMeshes"
+msgstr "Mallas de navegación."
 
 #: about/list_of_features.rst:449
-#, fuzzy
 msgid "Generate navigation meshes from the editor."
-msgstr ""
-"Genere formas de colisión triangular para cualquier malla desde el editor."
+msgstr "Genere mallas de navegación desde el editor."
 
 #: about/list_of_features.rst:452 tutorials/export/exporting_for_web.rst:176
 #: tutorials/networking/index.rst:2
@@ -3083,15 +3071,14 @@ msgid "Full support for Unicode including emoji."
 msgstr "Soporte completo para Unicode, incluido emojis."
 
 #: about/list_of_features.rst:475
-#, fuzzy
 msgid ""
 "Store localization strings using :doc:`CSV </tutorials/i18n/"
 "internationalizing_games>` or :doc:`gettext </tutorials/i18n/"
 "localization_using_gettext>`."
 msgstr ""
-"Almacena las strings de localización usando :ref:`CSV "
-"<doc_internationalizing_games>` o :ref:`gettext "
-"<doc_localization_using_gettext>`."
+"Almacena las cadenas de localización usando :doc:`CSV </tutorials/i18n/"
+"internationalizing_games>` o :doc:`gettext </tutorials/i18n/"
+"localization_using_gettext>`."
 
 #: about/list_of_features.rst:477
 msgid ""
@@ -3168,7 +3155,6 @@ msgid "Parse custom command line arguments."
 msgstr "Analizar los argumentos de la línea de comandos personalizada."
 
 #: about/list_of_features.rst:498
-#, fuzzy
 msgid ""
 ":doc:`Headless/server binaries </tutorials/export/"
 "exporting_for_dedicated_servers>` can be downloaded for Linux and :doc:"
@@ -3176,11 +3162,12 @@ msgid ""
 "can be used without a window using the ``--no-window`` :doc:`command line "
 "argument </tutorials/editor/command_line_tutorial>`."
 msgstr ""
-"Los binarios :ref:`Headless/servidor <doc_exporting_for_dedicated_servers>` "
-"pueden descargarse para Linux y :ref:`compilados para macOS "
-"<doc_compiling_for_osx>`. Cualquier binario puede utilizarse sin ventana "
-"utilizando el argumento de línea de comandos ``--no-window`` "
-"<doc_command_line_tutorial>`."
+":doc:`Los binarios sin cabecera/servidor </tutorials/export/"
+"exporting_for_dedicated_servers>` pueden descargarse para Linux y "
+":doc:`compilados para macOS </development/compiling/compiling_for_osx>`. "
+"Cualquier binario puede utilizarse sin ventana utilizando el argumento de "
+"línea de comandos ``--no-window`` :doc:`argumento de línea de comando </"
+"tutorials/editor/command_line_tutorial>`."
 
 #: about/list_of_features.rst:504
 msgid "Mobile"
@@ -3266,13 +3253,12 @@ msgid "Labels."
 msgstr "Etiquetas."
 
 #: about/list_of_features.rst:534
-#, fuzzy
 msgid ""
 "RichTextLabel for :doc:`text formatted using BBCode </tutorials/ui/"
 "bbcode_in_richtextlabel>`."
 msgstr ""
-"RichTextLabel para :ref:`texto formateado usando BBCode "
-"<doc_bbcode_in_richtextlabel>`."
+"RichTextLabel para :doc:`texto formateado usando BBCode </tutorials/ui/"
+"bbcode_in_richtextlabel>`."
 
 #: about/list_of_features.rst:535
 msgid "Trees (can also be used to represent tables)."
@@ -3283,13 +3269,12 @@ msgid "Color picker with RGB and HSV modes."
 msgstr "Selector de color con modos RGB y HSV."
 
 #: about/list_of_features.rst:537
-#, fuzzy
 msgid ""
 "Containers (horizontal, vertical, grid, flow, center, margin, aspect ratio, "
 "draggable splitter, …)."
 msgstr ""
 "Contenedores (horizontal, vertical, cuadrícula, centro, margen, relación de "
-"aspecto, divisor arrastrable, ...)."
+"aspecto, divisor arrastrable, …)."
 
 #: about/list_of_features.rst:538
 msgid "Controls can be rotated and scaled."
@@ -3422,13 +3407,12 @@ msgid "File formats"
 msgstr "Formato de archivo"
 
 #: about/list_of_features.rst:582
-#, fuzzy
 msgid ""
 "Scenes and resources can be saved in :doc:`text-based </development/"
 "file_formats/tscn>` or binary formats."
 msgstr ""
-"Las escenas y los recursos pueden ser guardados en :ref:`basado en texto "
-"<doc_tscn_file_format>` o formatos binarios."
+"Las escenas y los recursos pueden ser guardados en :doc:`basado en texto </"
+"development/file_formats/tscn>` o formatos binarios."
 
 #: about/list_of_features.rst:584
 msgid ""
@@ -3484,35 +3468,33 @@ msgstr ""
 "ejecutable para su distribución en un solo archivo."
 
 #: about/list_of_features.rst:599
-#, fuzzy
 msgid ""
 ":doc:`Export additional PCK files</tutorials/export/exporting_pcks>` that "
 "can be read by the engine to support mods and DLCs."
 msgstr ""
-":ref:`Exportar archivos PCK adicionales<doc_exporting_pcks>` que pueden ser "
-"leídos por el motor para soportar mods y DLCs."
+":doc:`Exportar archivos PCK adicionales</tutorials/export/exporting_pcks>` "
+"que pueden ser leídos por el motor para soportar mods y DLCs."
 
 #: about/list_of_features.rst:603
 msgid "Miscellaneous"
 msgstr "Misceláneas"
 
 #: about/list_of_features.rst:605
-#, fuzzy
 msgid ""
 ":doc:`Low-level access to servers </tutorials/performance/using_servers>` "
 "which allows bypassing the scene tree's overhead when needed."
 msgstr ""
-":ref:`Acceso de bajo nivel a los servidores <doc_using_servers>` que permite "
-"evitar la sobrecarga del árbol de la escena cuando sea necesario."
+":doc:`Acceso de bajo nivel a los servidores </tutorials/performance/"
+"using_servers>` lo cual concede evitar la sobrecarga del árbol de la escena "
+"cuando sea necesario."
 
 #: about/list_of_features.rst:607
-#, fuzzy
 msgid ""
 ":doc:`Command line interface </tutorials/editor/command_line_tutorial>` for "
 "automation."
 msgstr ""
-":ref:`La interfaz de la línea de comandos <doc_command_line_tutorial>` para "
-"automatización."
+":doc:`La interfaz de la línea de comandos </tutorials/editor/"
+"command_line_tutorial>` para automatización."
 
 #: about/list_of_features.rst:609
 msgid "Export and deploy projects using continuous integration platforms."
@@ -3529,27 +3511,26 @@ msgstr ""
 "main/tools/dist/shell>`__ está disponible para Bash, zsh y fish."
 
 #: about/list_of_features.rst:613
-#, fuzzy
 msgid ""
 "Support for :doc:`C++ modules </development/engine/custom_modules_in_cpp>` "
 "statically linked into the engine binary."
 msgstr ""
-"Soporte para :ref:`modulos C++ <doc_custom_modules_in_c++>` enlazados "
-"estáticamente al binario del motor."
+"Asistencia para :doc:`modulos C++ </development/engine/custom_modules_in_cpp>"
+"` enlazados estáticamente al binario del motor."
 
 #: about/list_of_features.rst:615
 msgid "Engine and editor written in C++03."
 msgstr "Motor y editor escrito en C++03."
 
 #: about/list_of_features.rst:617
-#, fuzzy
 msgid ""
 "Can be :doc:`compiled </development/compiling/"
 "introduction_to_the_buildsystem>` using GCC, Clang and MSVC. MinGW is also "
 "supported."
 msgstr ""
-"Puede ser :ref:`compilado <doc_introduction_to_the_buildsystem>` usando GCC, "
-"Clang y MSVC. MinGW también está soportado."
+"Puede ser :doc:`compilado </development/compiling/"
+"introduction_to_the_buildsystem>` usando GCC, Clang y MSVC. MinGW también "
+"está mantenido."
 
 #: about/list_of_features.rst:619
 msgid ""
@@ -3567,13 +3548,12 @@ msgid "Licensed under the permissive MIT license."
 msgstr "Licenciado bajo la licencia permisiva del MIT."
 
 #: about/list_of_features.rst:625
-#, fuzzy
 msgid ""
 "Open development process with :doc:`contributions welcome </contributing/"
 "ways_to_contribute>`."
 msgstr ""
-"Abre el proceso de desarrollo con :ref:`contributions welcome "
-"<doc_ways_to_contribute>`."
+"Abre el proceso de desarrollo con :doc:`contribuidores bienvenidos </"
+"contributing/ways_to_contribute>`."
 
 #: about/release_policy.rst:2
 msgid "Rebel Engine release policy"
@@ -3594,7 +3574,7 @@ msgstr ""
 
 #: about/release_policy.rst:10
 msgid "Rebel Engine versioning"
-msgstr ""
+msgstr "Versionado de Rebel Engine"
 
 #: about/release_policy.rst:12
 msgid ""
@@ -4278,16 +4258,16 @@ msgstr ""
 "detalles a continuación."
 
 #: contributing/api_writing_guidelines.rst:99
-#, fuzzy
 msgid ""
 "To check that the modifications you've made are correct in the generated "
 "documentation, build Rebel Engine and open the modified page in the built-in "
 "code reference. To learn how to compile the engine, read the :ref:"
 "`compilation guide <toc-devel-compiling>`."
 msgstr ""
-"Como alternativa, puedes compilar Rebel Engine y abrir la página modificada "
-"en la referencia de código integrada. Para aprender cómo compilar el motor, "
-"lee la :ref:`guía de compilación <toc-devel-compiling>`."
+"Para comprobar que las modificaciones que ha realizado son correctas en la "
+"documentación generada, compile Rebel Engine y abra la página modificada en "
+"la referencia de código integrada. Para aprender cómo compilar el motor, lee "
+"la :ref:`guía de compilación <toc-devel-compiling>`."
 
 #: contributing/api_writing_guidelines.rst:104
 msgid ""
@@ -4305,11 +4285,13 @@ msgid "Improve formatting with BBCode style tags"
 msgstr "Mejore el formato con etiquetas de estilo BBCode"
 
 #: contributing/api_writing_guidelines.rst:111
-#, fuzzy
 msgid ""
 "Rebel Engine's class reference supports BBCode-like tags. They add nice "
 "formatting to the text. Here's the list of available tags:"
-msgstr "Mejore el formato con etiquetas de estilo BBCode:"
+msgstr ""
+"La documentación de clases de Rebel Engine admite etiquetas tipo BBCode. "
+"Estas etiquetas dan un formato atractivo al texto. Aquí está la lista de "
+"etiquetas disponibles:"
 
 #: contributing/api_writing_guidelines.rst:115
 #: tutorials/ui/bbcode_in_richtextlabel.rst:51
@@ -4980,7 +4962,6 @@ msgstr ""
 "implementar una solución directamente."
 
 #: contributing/best_practices_for_engine_contributors.rst:129
-#, fuzzy
 msgid ""
 "Also, Rebel Toolbox's philosophy is to favor ease of use and maintenance "
 "over absolute performance. Performance optimizations will be considered, but "
@@ -5530,9 +5511,8 @@ msgstr ""
 "muy bienvenida."
 
 #: contributing/building_the_documentation.rst:2
-#, fuzzy
 msgid "Building Rebel Documentation with Sphinx"
-msgstr "Contruyendo el manual con Sphinx"
+msgstr "Construir la Documentación de Rebel con Sphinx"
 
 #: contributing/building_the_documentation.rst:4
 msgid ""
@@ -5550,18 +5530,23 @@ msgid ""
 "This page explains how to build Rebel Documentation locally. It is divided "
 "into 4 sections:"
 msgstr ""
+"Esta página explica como crear la Documentación de Rebel localmente. Está "
+"dividido en 4 secciones:"
 
 #: contributing/building_the_documentation.rst:14
 msgid "`Overview of the Rebel Documentation build process`_"
 msgstr ""
+"`Descripción general del proceso de compilación de la Documentación de "
+"Rebel`_"
 
 #: contributing/building_the_documentation.rst:15
 msgid "`Preparing your system for building Rebel Documentation locally`_"
 msgstr ""
+"`Preparando tu sistema para generar la documentación de Rebel localmente`_"
 
 #: contributing/building_the_documentation.rst:16
 msgid "`Building and viewing Rebel Documentation locally`_"
-msgstr ""
+msgstr "`Creación y visualización de la documentación de Rebel localmente`_"
 
 #: contributing/building_the_documentation.rst:17
 msgid "`Known issues and troubleshooting`_"
@@ -5570,8 +5555,10 @@ msgstr "`Incidencias conocidas y soluciones`_"
 #: contributing/building_the_documentation.rst:20
 msgid "Overview of the Rebel Documentation build process"
 msgstr ""
+"Descripción general del proceso de compilación de la documentación de Rebel"
 
 #: contributing/building_the_documentation.rst:22
+#, fuzzy
 msgid ""
 "The documentation uses the `reStructuredText <https://docutils.sourceforge."
 "io/rst.html>`__ (reST) file format. The Rebel Documentation website is "
@@ -5579,8 +5566,14 @@ msgid ""
 "`Docutils <https://docutils.sourceforge.io/>`__ to convert the reST files to "
 "HTML."
 msgstr ""
+"La documentación utiliza el formato de archivo `reStructuredText <https://"
+"docutils.sourceforge.io/rst.html>`__ (reST). El sitio web de documentación "
+"de Rebel se genera utilizando `Sphinx <https://www.sphinx-doc.org/>`__, que "
+"utiliza `Docutils <https://docutils.sourceforge.io/>`__ para convertir los "
+"archivos reST a HTML."
 
 #: contributing/building_the_documentation.rst:26
+#, fuzzy
 msgid ""
 "`Rebel Documentation <https://docs.rebeltoolbox.com/>`__ is hosted by `Read "
 "the Docs <https://readthedocs.org/>`__. Whenever the `Rebel Documentation "
@@ -5589,6 +5582,14 @@ msgid ""
 "Documentation using Sphinx. If the build is successful, the update is "
 "published to the Rebel Documentation website."
 msgstr ""
+"La documentación de Rebel («Rebel Documentation <https://"
+"docs.rebeltoolbox.com/>») está alojada en Read the Docs («Read the Docs "
+"<https://readthedocs.org/>»). Cada vez que se actualiza el repositorio de la "
+"documentación de Rebel («Rebel Documentation <https://github.com/"
+"RebelToolbox/RebelDocumentation>»), Read the Docs actualiza su copia local y "
+"compila la documentación de Rebel mediante Sphinx. Si la compilación es "
+"exitosa, la actualización se publica en el sitio web de la documentación de "
+"Rebel."
 
 #: contributing/building_the_documentation.rst:31
 msgid ""
@@ -5599,23 +5600,29 @@ msgid ""
 "build is successful, it will be published on a special build website, where "
 "the changes can be reviewed."
 msgstr ""
+"Para garantizar que todas las actualizaciones se compilen correctamente, el "
+"repositorio de documentación de Rebel se actualiza mediante solicitudes de "
+"extracción (Pull Requests <https://docs.github.com/en/pull-requests>). Cada "
+"vez que se crea o actualiza una solicitud de extracción, Read the Docs crea "
+"una copia local de la actualización y la compila. Si la compilación es "
+"exitosa, se publicará en un sitio web específico para compilaciones, donde "
+"se podrán revisar los cambios."
 
 #: contributing/building_the_documentation.rst:37
 msgid "You can do the same thing manually, by:"
-msgstr ""
+msgstr "Puedes hacer lo mismo manualmente, de la siguiente manera:"
 
 #: contributing/building_the_documentation.rst:39
 msgid "Creating a local copy of the Rebel Documentation repository"
-msgstr ""
+msgstr "Creación de una copia local del repositorio de Documentación de Rebel"
 
 #: contributing/building_the_documentation.rst:40
-#, fuzzy
 msgid "Building Rebel Documentation locally"
-msgstr "Actualizando plantilla de documentación"
+msgstr "Generar la Documentación de Rebel localmente"
 
 #: contributing/building_the_documentation.rst:41
 msgid "Reviewing your changes locally"
-msgstr ""
+msgstr "Revisar sus cambios localmente"
 
 #: contributing/building_the_documentation.rst:43
 msgid ""
@@ -5623,44 +5630,47 @@ msgid ""
 "Documentation locally. The following section will explain how to build and "
 "view your local copy of Rebel Documentation."
 msgstr ""
+"La siguiente sección explicará como preparar su sistema para compilar "
+"localmente la Documentación de Rebel. La sección posterior explicará como "
+"compilar y visualizar su copia local de la Documentación de Rebel."
 
 #: contributing/building_the_documentation.rst:47
 msgid "Preparing your system for building Rebel Documentation locally"
-msgstr ""
+msgstr "Preparando tu sistema para generar la documentación de Rebel localmente"
 
 #: contributing/building_the_documentation.rst:49
 msgid "To build and view a local copy of Rebel Documentation you will need to:"
 msgstr ""
+"Para crear y visualizar una copia local de la documentación de Rebel, "
+"necesitará:"
 
 #: contributing/building_the_documentation.rst:51
 msgid "`Create a local copy of the Rebel Documentation repository`_"
-msgstr ""
+msgstr "`Crea una copia local del repositorio de documentación de Rebel`_"
 
 #: contributing/building_the_documentation.rst:52
 msgid "`Install Python3 and Pip3`_"
-msgstr ""
+msgstr "`Instala Python3 y Pip3`_"
 
 #: contributing/building_the_documentation.rst:53
-#, fuzzy
 msgid "`Install Sphinx`_"
-msgstr "Instalando plugins"
+msgstr "`Instalar Sphinx`_"
 
 #: contributing/building_the_documentation.rst:54
 msgid "`Install Python virtual environments`_"
-msgstr ""
+msgstr "`Instalar entorno virtual de Python`_"
 
 #: contributing/building_the_documentation.rst:55
-#, fuzzy
 msgid "`Create a Python virtual environment`_"
-msgstr "Configurar el entorno de compilación personalizada"
+msgstr "`Crea un entorno virtual en Python`_"
 
 #: contributing/building_the_documentation.rst:56
 msgid "`Install all the Rebel Documentation requirements`_"
-msgstr ""
+msgstr "`Instala todos los requisitos de la Documentación de Rebel`_"
 
 #: contributing/building_the_documentation.rst:59
 msgid "Create a local copy of the Rebel Documentation repository"
-msgstr ""
+msgstr "Crea una copia local del repositorio de Documentación de Rebel"
 
 #: contributing/building_the_documentation.rst:61
 msgid ""
@@ -5679,16 +5689,21 @@ msgid ""
 "not, you can create a local copy by opening up a command prompt and running "
 "the following command:"
 msgstr ""
+"Lo ideal es que ya hayas creado una copia local de la documentación de "
+"Rebel. Si no es así, puedes crear una copia local abriendo la línea de "
+"comandos y ejecutando la siguiente instrucción:"
 
 #: contributing/building_the_documentation.rst:74
 msgid ""
 "This will create a folder called ``RebelDocumentation`` which will contain a "
 "copy of the Rebel Documentation repository."
 msgstr ""
+"Esto creará una carpeta llamada ``RebelDocumentation`` que contendrá una "
+"copia del repositorio de la Documentación de Rebel."
 
 #: contributing/building_the_documentation.rst:77
 msgid "Install Python3 and Pip3"
-msgstr ""
+msgstr "Instalar Python3 y Pip3"
 
 #: contributing/building_the_documentation.rst:79
 msgid ""
@@ -5697,6 +5712,10 @@ msgid ""
 "the package manager used by Python to install the software packages needed "
 "by Sphinx."
 msgstr ""
+"`Python <https://www.python.org/>`__ es el lenguaje de programación "
+"utilizado por `Sphinx <https://www.sphinx-doc.org/>`__. `Pip <https://"
+"pip.pypa.io/>`__ es el gestor de paquetes utilizado por Python para instalar "
+"los paquetes de software necesarios para Sphinx."
 
 #: contributing/building_the_documentation.rst:82
 msgid ""
@@ -5705,6 +5724,10 @@ msgid ""
 "version of Python. For more information go to the Python download website: "
 "https://www.python.org/downloads/"
 msgstr ""
+"Es posible que Python3 ya esté instalado en su computadora. Si Python no "
+"está instalado o su versión de Python no está actualizada, instale la última "
+"versión de Python. Para obtener más información, visite el sitio web de "
+"descarga de Python: https://www.python.org/downloads/"
 
 #: contributing/building_the_documentation.rst:86
 msgid ""
@@ -5712,11 +5735,13 @@ msgid ""
 "to the Pip installation website for instructions on how to install it: "
 "https://pip.pypa.io/en/stable/installation/"
 msgstr ""
+"Pip normalmente se instala al instalar Python. Si Pip no está instalado, "
+"visite el sitio web de instalación de Pip para obtener instrucciones sobre "
+"cómo instalarlo: https://pip.pypa.io/en/stable/installation/"
 
 #: contributing/building_the_documentation.rst:91
-#, fuzzy
 msgid "Install Sphinx"
-msgstr "Instalación"
+msgstr "Instalar Sphinx"
 
 #: contributing/building_the_documentation.rst:93
 msgid ""
@@ -5724,33 +5749,37 @@ msgid ""
 "files. Refer to the Sphinx installation website for instructions on how to "
 "install it: https://www.sphinx-doc.org/en/master/usage/installation.html"
 msgstr ""
+"Sphinx se utiliza para generar la Documentación de Rebel a partir de los "
+"archivos ``.rst`` del repositorio. Consulta el sitio web de instalación de "
+"Sphinx para obtener instrucciones sobre cómo instalarlo: https://www.sphinx-"
+"doc.org/en/master/usage/installation.html"
 
 #: contributing/building_the_documentation.rst:98
 msgid "Install Python virtual environments"
-msgstr ""
+msgstr "Instalar entornos virtuales de Python"
 
 #: contributing/building_the_documentation.rst:100
 msgid ""
 "We highly recommend running your Sphinx builds in a `Python virtual "
 "environment <https://virtualenv.pypa.io/en/latest/index.html>`__."
 msgstr ""
+"Recomendamos encarecidamente ejecutar sus compilaciones de Sphinx en un "
+"`entorno virtual de Python <https://virtualenv.pypa.io/en/latest/index.html>"
+"`__."
 
 #: contributing/building_the_documentation.rst:102
 msgid "You can use ``pip`` to install ``virtualenv``:"
-msgstr ""
+msgstr "Puedes usar ``pip`` para instalar ``virtualenv``:"
 
 #: contributing/building_the_documentation.rst:110
-#, fuzzy
 msgid "Create a Python virtual environment"
-msgstr "Configurar el entorno de compilación personalizada"
+msgstr "Cree un entorno virtual de Python"
 
 #: contributing/building_the_documentation.rst:112
-#, fuzzy
 msgid ""
 "To create and activate the virtual environment run the following commands:"
 msgstr ""
-"Para instalar SCons, abre la línea de comandos y ejecuta el siguiente "
-"comando:"
+"Para crear y activar el entorno virtual, ejecute los siguientes comandos:"
 
 #: contributing/building_the_documentation.rst:137
 msgid ""
@@ -5758,10 +5787,13 @@ msgid ""
 "Git updates. Therefore, it is safe to create the ``env`` virtual environment "
 "in your local Rebel Documentation folder."
 msgstr ""
+"El entorno virtual denominado ``env`` está excluido de las actualizaciones "
+"de Git de la documentación de Rebel. Por lo tanto, puede crear sin problemas "
+"el entorno virtual ``env`` en la carpeta local de la documentación de Rebel."
 
 #: contributing/building_the_documentation.rst:141
 msgid "Install all the Rebel Documentation requirements"
-msgstr ""
+msgstr "Instala todos los requisitos de la Documentación de Rebel"
 
 #: contributing/building_the_documentation.rst:143
 msgid ""
