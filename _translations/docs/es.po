@@ -1170,7 +1170,7 @@ msgstr ""
 "**Mantener pequeño el peso del ejecutable del editor.** No todos tienen una "
 "conexión a Internet rápida. Asegurando que todos puedan descargar el editor "
 "de Rebel Engine, extraerlo y ejecutarlo en menos de 5 minutos hace a Rebel "
-"Engine máas accesible a desarrolladores en todos los países."
+"Engine más accesible a desarrolladores en todos los países."
 
 #: about/faq.rst:279
 msgid ""
