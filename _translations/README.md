@@ -110,6 +110,14 @@ To build Rebel Toolbox Documentation for another language requires supported tra
 
 See the above sections for how we create supported versions for each part.
 
+Once supported versions of both parts are available,
+the language is added to the supported languages in the Sphinx configuration file.
+In the `conf.py` file, section 3: Options for internationalization,
+the supported language is added to the `supported_languages` dictionary.
+The dictionary entry's key is the [language code used by Weblate](https://docs.weblate.org/en/latest/admin/languages.html#language-code).
+The dictionary entry's value is the language's translation of "Rebel Toolbox (%s) documentation in English",
+where (%s) will automatically be replaced with the current version number.
+
 To build the html documentation for a supported language,
 run `make html LANGUAGE_CODE=<LANGUAGE_CODE>`.
 The [Makefile](https://github.com/RebelToolbox/RebelDocumentation/blob/main/Makefile) will copy the supported Rebel Engine API translated language's reST files found in the `api/<LANGUAGE_CODE>` folder to the Rebel Documentation root directory [`api/`](https://github.com/RebelToolbox/RebelDocumentation/tree/main/api) folder.
