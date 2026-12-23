@@ -202,9 +202,8 @@ only available with GDScript.
     var scene = preload("res://MyScene.tscn")
 
 At that point, ``scene`` is a packed scene resource, not a node. To create the
-actual node, you need to call :ref:`PackedScene.instance()
-<class_PackedScene_method_instance>`. It returns a tree of nodes that you can
-as a child of your current node.
+actual node, you need to call :ref:`PackedScene.instance() <class_PackedScene_method_instance>`.
+It returns a tree of nodes that you can as a child of your current node.
 
 .. tabs::
  .. code-tab:: gdscript GDScript
