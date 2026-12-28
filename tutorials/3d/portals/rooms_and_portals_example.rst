@@ -22,7 +22,7 @@ Step 1
 - We have named the room ``Kitchen``.
 - We will now create the geometry of our room. The names you give to the geometry is up to you.
 - Create a :ref:`MeshInstance<class_MeshInstance>` for the floor. Create a box by adding a CubeMesh resource to the MeshInstance. Scale and position it to form a floor.
-- Create MeshInstances for the walls. Create more box meshes for this, then scale and position them. Be sure to leave an opening on one side. You will need to create two wall segments to do this on that side.
+- Create :ref:`MeshInstances<class_MeshInstance>` for the walls. Create more box meshes for this, then scale and position them. Be sure to leave an opening on one side. You will need to create two wall segments to do this on that side.
 
 Step 2
 ~~~~~~
