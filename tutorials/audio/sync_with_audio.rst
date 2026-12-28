@@ -19,7 +19,7 @@ The most common way to reduce latency is to shrink the audio buffers (again, by 
 
 This is a common tradeoff, so Rebel Engine ships with sensible defaults that should not need to be altered.
 
-The problem, in the end, is not this slight delay but synchronizing graphics and audio for games that require it. Rebel Egnine includes some helpers to obtain more precise playback timing.
+The problem, in the end, is not this slight delay but synchronizing graphics and audio for games that require it. Rebel Engine includes some helpers to obtain more precise playback timing.
 
 Using the system clock to sync
 ------------------------------
