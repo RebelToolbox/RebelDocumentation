@@ -63408,7 +63408,7 @@ msgstr ""
 "com/godotengine/godot/issues?q=is:issue+is:open+label:platform:html5+ios>`__ "
 "(independientemente del navegador). Recomendamos utilizar la :doc:"
 "`funcionalidad de exportación nativa de iOS </tutorials/export/"
-"exporting_for_ios>`` en su lugar, ya que también dará como resultado un "
+"exporting_for_ios>` en su lugar, ya que también dará como resultado un "
 "mejor rendimiento."
 
 #: tutorials/export/exporting_for_web.rst:26
@@ -113510,8 +113510,10 @@ msgid ""
 ":doc:`CanvasItem </tutorials/shaders/shader_reference/canvas_item_shader>` "
 "shaders are used to draw all 2D"
 msgstr ""
-":doc:`CanvasItem </tutorials/shaders/shader_reference/canvas_item_shader>` "
-"los shaders se utilizan para dibujar todo en 2D"
+"En Rebel Engine, los :doc:`CanvasItem </tutorials/shaders/shader_reference/"
+"canvas_item_shader>` shaders se utilizan para dibujar todo en 2D, mientras "
+"que los :doc:`Spatial </tutorials/shaders/shader_reference/spatial_shader>` "
+"shaders se emplean para dibujar todos los objetos 3D."
 
 #: tutorials/shaders/your_first_shader/your_first_2d_shader.rst:24
 #, fuzzy
