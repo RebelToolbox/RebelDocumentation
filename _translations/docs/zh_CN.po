@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Rebel Documentation 1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/RebelToolbox/RebelDocumentation\n"
-"POT-Creation-Date: 2026-11-14 04:29+0000\n"
+"POT-Creation-Date: 2027-01-02 04:27+0000\n"
 "PO-Revision-Date: 2023-09-18 08:20+0000\n"
 "Last-Translator: Houtaroy <Houtaroy@gmail.com>\n"
 "Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/"
@@ -37776,10 +37776,12 @@ msgstr ""
 "添加一个 CubeMesh 资源形成盒子，然后缩放平移成地板的样子。"
 
 #: tutorials/3d/portals/rooms_and_portals_example.rst:25
+#, fuzzy
 msgid ""
-"Create MeshInstances for the walls. Create more box meshes for this, then "
-"scale and position them. Be sure to leave an opening on one side. You will "
-"need to create two wall segments to do this on that side."
+"Create :ref:`MeshInstances<class_MeshInstance>` for the walls. Create more "
+"box meshes for this, then scale and position them. Be sure to leave an "
+"opening on one side. You will need to create two wall segments to do this on "
+"that side."
 msgstr ""
 "为墙壁添加几个 MeshInstance。创建的应该也是盒子网格，然后缩放平移即可。记得留"
 "一个开口，开口那一面墙需要分两段。"
@@ -47638,7 +47640,7 @@ msgstr ""
 #, fuzzy
 msgid ""
 "The problem, in the end, is not this slight delay but synchronizing graphics "
-"and audio for games that require it. Rebel Egnine includes some helpers to "
+"and audio for games that require it. Rebel Engine includes some helpers to "
 "obtain more precise playback timing."
 msgstr ""
 "归根结底, 问题并不在于这一点点的延迟, 而是同步游戏的画面和声音. 从Godot 3.2开"
@@ -93560,7 +93562,7 @@ msgstr ""
 "ref:`PackedScene.instance() <class_PackedScene_method_instance>`\\ 。它返回的"
 "是一棵节点树，可以添加为当前节点的子节点。"
 
-#: tutorials/scripting/nodes_and_scene_instances.rst:220
+#: tutorials/scripting/nodes_and_scene_instances.rst:219
 msgid ""
 "The advantage of this two-step process is you can keep a packed scene loaded "
 "and create new instances on the fly. For example, to quickly instance "
@@ -102504,16 +102506,9 @@ msgstr ""
 #, fuzzy
 msgid ""
 ":doc:`CanvasItem </tutorials/shaders/shader_reference/canvas_item_shader>` "
-"shaders are used to draw all 2D"
-msgstr ""
-":ref:`CanvasItem <doc_canvas_item_shader>` 着色器用于绘制 Godot 中的所有 2D "
-"的"
-
-#: tutorials/shaders/your_first_shader/your_first_2d_shader.rst:24
-#, fuzzy
-msgid ""
-"objects in Rebel Engine, while :doc:`Spatial </tutorials/shaders/"
-"shader_reference/spatial_shader>` shaders are used to draw all 3D objects."
+"shaders are used to draw all 2D objects in Rebel Engine, while :doc:`Spatial "
+"</tutorials/shaders/shader_reference/spatial_shader>` shaders are used to "
+"draw all 3D objects."
 msgstr ""
 "对象，而 :ref:`Spatial <doc_spatial_shader>` 着色器则用于绘制所有 3D 对象。"
 
@@ -104524,13 +104519,14 @@ msgid "``color`` is the color of a given character."
 msgstr "``color`` 是一种预先规定的字符颜色."
 
 #: tutorials/ui/bbcode_in_richtextlabel.rst:245
+#, fuzzy
 msgid ""
 "Finally, ``env`` is a :ref:`class_Dictionary` of parameters assigned to a "
 "given custom effect. You can use :ref:`get() <class_Dictionary_method_get>` "
 "with an optional default value to retrieve each parameter, if specified by "
 "the user. For example ``[custom_fx spread=0.5 color=#FFFF00]test[/"
 "custom_fx]`` would have a float ``spread`` and Color ``color`` parameters in "
-"its ` `env`` Dictionary. See below for more usage examples."
+"its ``env`` Dictionary. See below for more usage examples."
 msgstr ""
 "最后, ``env`` 是一个指定自定义效果的参数 :ref:`class_Dictionary` . 如果用户指"
 "定, 您可以使用 :ref:`Get()<CLASS_Dictionary_Method_Get>` 和可选默认值来检索每"

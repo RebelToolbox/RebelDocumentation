@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Rebel Documentation 1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/RebelToolbox/RebelDocumentation\n"
-"POT-Creation-Date: 2026-11-14 04:29+0000\n"
+"POT-Creation-Date: 2027-01-02 04:27+0000\n"
 "PO-Revision-Date: 2023-09-18 08:20+0000\n"
 "Last-Translator: neuve project <neuvecom@gmail.com>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/rebel-toolbox/"
@@ -38308,9 +38308,10 @@ msgstr ""
 
 #: tutorials/3d/portals/rooms_and_portals_example.rst:25
 msgid ""
-"Create MeshInstances for the walls. Create more box meshes for this, then "
-"scale and position them. Be sure to leave an opening on one side. You will "
-"need to create two wall segments to do this on that side."
+"Create :ref:`MeshInstances<class_MeshInstance>` for the walls. Create more "
+"box meshes for this, then scale and position them. Be sure to leave an "
+"opening on one side. You will need to create two wall segments to do this on "
+"that side."
 msgstr ""
 
 #: tutorials/3d/portals/rooms_and_portals_example.rst:28
@@ -48697,7 +48698,7 @@ msgstr ""
 #, fuzzy
 msgid ""
 "The problem, in the end, is not this slight delay but synchronizing graphics "
-"and audio for games that require it. Rebel Egnine includes some helpers to "
+"and audio for games that require it. Rebel Engine includes some helpers to "
 "obtain more precise playback timing."
 msgstr ""
 "問題は、最終的に、このわずかな遅延ではなく、それを必要とするゲームのグラ"
@@ -95496,7 +95497,7 @@ msgstr ""
 "<class_PackedScene_method_instance>`\\ 関数を呼び出す必要があります。これによ"
 "り、アクティブシーンに追加できるノードのツリーが返されます:"
 
-#: tutorials/scripting/nodes_and_scene_instances.rst:220
+#: tutorials/scripting/nodes_and_scene_instances.rst:219
 #, fuzzy
 msgid ""
 "The advantage of this two-step process is you can keep a packed scene loaded "
@@ -105151,16 +105152,9 @@ msgstr ""
 #, fuzzy
 msgid ""
 ":doc:`CanvasItem </tutorials/shaders/shader_reference/canvas_item_shader>` "
-"shaders are used to draw all 2D"
-msgstr ""
-":ref:`canvas_item <doc_canvas_item_shader>` シェーダーは全ての2Dの描画に使わ"
-"れる"
-
-#: tutorials/shaders/your_first_shader/your_first_2d_shader.rst:24
-#, fuzzy
-msgid ""
-"objects in Rebel Engine, while :doc:`Spatial </tutorials/shaders/"
-"shader_reference/spatial_shader>` shaders are used to draw all 3D objects."
+"shaders are used to draw all 2D objects in Rebel Engine, while :doc:`Spatial "
+"</tutorials/shaders/shader_reference/spatial_shader>` shaders are used to "
+"draw all 3D objects."
 msgstr ""
 ":ref:`CanvasItem <doc_canvas_item_shader>` シェーダーはGodotのすべての2Dオブ"
 "ジェクトを描画するために使用され、\\ :ref:`Spatial <doc_spatial_shader>` "
@@ -107339,13 +107333,14 @@ msgid "``color`` is the color of a given character."
 msgstr "``color`` は、指定された文字の色です。"
 
 #: tutorials/ui/bbcode_in_richtextlabel.rst:245
+#, fuzzy
 msgid ""
 "Finally, ``env`` is a :ref:`class_Dictionary` of parameters assigned to a "
 "given custom effect. You can use :ref:`get() <class_Dictionary_method_get>` "
 "with an optional default value to retrieve each parameter, if specified by "
 "the user. For example ``[custom_fx spread=0.5 color=#FFFF00]test[/"
 "custom_fx]`` would have a float ``spread`` and Color ``color`` parameters in "
-"its ` `env`` Dictionary. See below for more usage examples."
+"its ``env`` Dictionary. See below for more usage examples."
 msgstr ""
 "最後に、\\ ``env`` は、特定のカスタムエフェクトに割り当てられたパラメーター"
 "の :ref:`class_Dictionary` です。ユーザーが指定した場合、\\ :ref:`get() "
