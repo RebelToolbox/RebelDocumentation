@@ -29,17 +29,17 @@ Properties
 ----------
 
 +---------------------------------+-------------------------------------------------------------------------------------+------------------+
-| :ref:`float<class_float>`       | :ref:`areaAngular_stiffness<class_SoftBody_property_areaAngular_stiffness>`         | ``0.5``          |
+| :ref:`float<class_float>`       | :ref:`areaAngular_stiffness<class_SoftBody_property_areaAngular_stiffness>`         | ``0.0``          |
 +---------------------------------+-------------------------------------------------------------------------------------+------------------+
 | :ref:`int<class_int>`           | :ref:`collision_layer<class_SoftBody_property_collision_layer>`                     | ``1``            |
 +---------------------------------+-------------------------------------------------------------------------------------+------------------+
 | :ref:`int<class_int>`           | :ref:`collision_mask<class_SoftBody_property_collision_mask>`                       | ``1``            |
 +---------------------------------+-------------------------------------------------------------------------------------+------------------+
-| :ref:`float<class_float>`       | :ref:`damping_coefficient<class_SoftBody_property_damping_coefficient>`             | ``0.01``         |
+| :ref:`float<class_float>`       | :ref:`damping_coefficient<class_SoftBody_property_damping_coefficient>`             | ``0.0``          |
 +---------------------------------+-------------------------------------------------------------------------------------+------------------+
 | :ref:`float<class_float>`       | :ref:`drag_coefficient<class_SoftBody_property_drag_coefficient>`                   | ``0.0``          |
 +---------------------------------+-------------------------------------------------------------------------------------+------------------+
-| :ref:`float<class_float>`       | :ref:`linear_stiffness<class_SoftBody_property_linear_stiffness>`                   | ``0.5``          |
+| :ref:`float<class_float>`       | :ref:`linear_stiffness<class_SoftBody_property_linear_stiffness>`                   | ``0.0``          |
 +---------------------------------+-------------------------------------------------------------------------------------+------------------+
 | :ref:`NodePath<class_NodePath>` | :ref:`parent_collision_ignore<class_SoftBody_property_parent_collision_ignore>`     | ``NodePath("")`` |
 +---------------------------------+-------------------------------------------------------------------------------------+------------------+
@@ -51,11 +51,11 @@ Properties
 +---------------------------------+-------------------------------------------------------------------------------------+------------------+
 | :ref:`bool<class_bool>`         | :ref:`ray_pickable<class_SoftBody_property_ray_pickable>`                           | ``true``         |
 +---------------------------------+-------------------------------------------------------------------------------------+------------------+
-| :ref:`int<class_int>`           | :ref:`simulation_precision<class_SoftBody_property_simulation_precision>`           | ``5``            |
+| :ref:`int<class_int>`           | :ref:`simulation_precision<class_SoftBody_property_simulation_precision>`           | ``0``            |
 +---------------------------------+-------------------------------------------------------------------------------------+------------------+
-| :ref:`float<class_float>`       | :ref:`total_mass<class_SoftBody_property_total_mass>`                               | ``1.0``          |
+| :ref:`float<class_float>`       | :ref:`total_mass<class_SoftBody_property_total_mass>`                               | ``0.0``          |
 +---------------------------------+-------------------------------------------------------------------------------------+------------------+
-| :ref:`float<class_float>`       | :ref:`volume_stiffness<class_SoftBody_property_volume_stiffness>`                   | ``0.5``          |
+| :ref:`float<class_float>`       | :ref:`volume_stiffness<class_SoftBody_property_volume_stiffness>`                   | ``0.0``          |
 +---------------------------------+-------------------------------------------------------------------------------------+------------------+
 
 Methods
@@ -91,7 +91,7 @@ Property Descriptions
 - :ref:`float<class_float>` **areaAngular_stiffness**
 
 +-----------+----------------------------------+
-| *Default* | ``0.5``                          |
+| *Default* | ``0.0``                          |
 +-----------+----------------------------------+
 | *Setter*  | set_areaAngular_stiffness(value) |
 +-----------+----------------------------------+
@@ -141,7 +141,7 @@ The physics layers this SoftBody scans for collisions. See :ref:`Collision layer
 - :ref:`float<class_float>` **damping_coefficient**
 
 +-----------+--------------------------------+
-| *Default* | ``0.01``                       |
+| *Default* | ``0.0``                        |
 +-----------+--------------------------------+
 | *Setter*  | set_damping_coefficient(value) |
 +-----------+--------------------------------+
@@ -169,7 +169,7 @@ The physics layers this SoftBody scans for collisions. See :ref:`Collision layer
 - :ref:`float<class_float>` **linear_stiffness**
 
 +-----------+-----------------------------+
-| *Default* | ``0.5``                     |
+| *Default* | ``0.0``                     |
 +-----------+-----------------------------+
 | *Setter*  | set_linear_stiffness(value) |
 +-----------+-----------------------------+
@@ -259,7 +259,7 @@ If ``true``, the ``SoftBody`` will respond to :ref:`RayCast<class_RayCast>`\ s.
 - :ref:`int<class_int>` **simulation_precision**
 
 +-----------+---------------------------------+
-| *Default* | ``5``                           |
+| *Default* | ``0``                           |
 +-----------+---------------------------------+
 | *Setter*  | set_simulation_precision(value) |
 +-----------+---------------------------------+
@@ -275,7 +275,7 @@ Increasing this value will improve the resulting simulation, but can affect perf
 - :ref:`float<class_float>` **total_mass**
 
 +-----------+-----------------------+
-| *Default* | ``1.0``               |
+| *Default* | ``0.0``               |
 +-----------+-----------------------+
 | *Setter*  | set_total_mass(value) |
 +-----------+-----------------------+
@@ -291,7 +291,7 @@ The SoftBody's mass.
 - :ref:`float<class_float>` **volume_stiffness**
 
 +-----------+-----------------------------+
-| *Default* | ``0.5``                     |
+| *Default* | ``0.0``                     |
 +-----------+-----------------------------+
 | *Setter*  | set_volume_stiffness(value) |
 +-----------+-----------------------------+
