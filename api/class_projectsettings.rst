@@ -586,8 +586,6 @@ Properties
 +-----------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------+
 | :ref:`bool<class_bool>`                       | :ref:`physics/2d/use_bvh<class_ProjectSettings_property_physics/2d/use_bvh>`                                                                                         | ``true``                                                                                               |
 +-----------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------+
-| :ref:`bool<class_bool>`                       | :ref:`physics/3d/active_soft_world<class_ProjectSettings_property_physics/3d/active_soft_world>`                                                                     | ``true``                                                                                               |
-+-----------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------+
 | :ref:`float<class_float>`                     | :ref:`physics/3d/default_angular_damp<class_ProjectSettings_property_physics/3d/default_angular_damp>`                                                               | ``0.1``                                                                                                |
 +-----------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------+
 | :ref:`float<class_float>`                     | :ref:`physics/3d/default_gravity<class_ProjectSettings_property_physics/3d/default_gravity>`                                                                         | ``9.8``                                                                                                |
@@ -601,6 +599,12 @@ Properties
 | :ref:`float<class_float>`                     | :ref:`physics/3d/rebel_physics/bvh_collision_margin<class_ProjectSettings_property_physics/3d/rebel_physics/bvh_collision_margin>`                                   | ``0.1``                                                                                                |
 +-----------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------+
 | :ref:`bool<class_bool>`                       | :ref:`physics/3d/rebel_physics/use_bvh<class_ProjectSettings_property_physics/3d/rebel_physics/use_bvh>`                                                             | ``true``                                                                                               |
++-----------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------+
+| :ref:`float<class_float>`                     | :ref:`physics/3d/sleep_threshold_angular<class_ProjectSettings_property_physics/3d/sleep_threshold_angular>`                                                         | ``0.139626``                                                                                           |
++-----------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------+
+| :ref:`float<class_float>`                     | :ref:`physics/3d/sleep_threshold_linear<class_ProjectSettings_property_physics/3d/sleep_threshold_linear>`                                                           | ``0.1``                                                                                                |
++-----------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------+
+| :ref:`float<class_float>`                     | :ref:`physics/3d/time_before_sleep<class_ProjectSettings_property_physics/3d/time_before_sleep>`                                                                     | ``0.5``                                                                                                |
 +-----------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------+
 | :ref:`bool<class_bool>`                       | :ref:`physics/common/enable_object_picking<class_ProjectSettings_property_physics/common/enable_object_picking>`                                                     | ``true``                                                                                               |
 +-----------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------+
@@ -4277,18 +4281,6 @@ Enables the use of bounding volume hierarchy instead of hash grid for 2D physics
 
 ----
 
-.. _class_ProjectSettings_property_physics/3d/active_soft_world:
-
-- :ref:`bool<class_bool>` **physics/3d/active_soft_world**
-
-+-----------+----------+
-| *Default* | ``true`` |
-+-----------+----------+
-
-Sets whether the 3D physics world will be created with support for :ref:`SoftBody<class_SoftBody>` physics. Only applies to the Bullet physics engine.
-
-----
-
 .. _class_ProjectSettings_property_physics/3d/default_angular_damp:
 
 - :ref:`float<class_float>` **physics/3d/default_angular_damp**
@@ -4365,7 +4357,7 @@ The default linear damp in 3D.
 
 Sets which physics engine to use for 3D physics.
 
-"DEFAULT" is currently the `Bullet <https://pybullet.org/wordpress/>`__ physics engine. The "Rebel Physics" engine is still supported as an alternative.
+"DEFAULT" and "Rebel Physics" are the same, as there is currently no alternative 3D physics server implemented.
 
 ----
 
@@ -4394,6 +4386,36 @@ The default value will work well in most situations. A value of 0.0 will turn th
 +-----------+----------+
 
 Enables the use of bounding volume hierarchy instead of octree for 3D physics spatial partitioning. This may give better performance.
+
+----
+
+.. _class_ProjectSettings_property_physics/3d/sleep_threshold_angular:
+
+- :ref:`float<class_float>` **physics/3d/sleep_threshold_angular**
+
++-----------+--------------+
+| *Default* | ``0.139626`` |
++-----------+--------------+
+
+----
+
+.. _class_ProjectSettings_property_physics/3d/sleep_threshold_linear:
+
+- :ref:`float<class_float>` **physics/3d/sleep_threshold_linear**
+
++-----------+---------+
+| *Default* | ``0.1`` |
++-----------+---------+
+
+----
+
+.. _class_ProjectSettings_property_physics/3d/time_before_sleep:
+
+- :ref:`float<class_float>` **physics/3d/time_before_sleep**
+
++-----------+---------+
+| *Default* | ``0.5`` |
++-----------+---------+
 
 ----
 
