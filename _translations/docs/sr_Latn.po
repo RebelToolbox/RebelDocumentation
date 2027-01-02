@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Rebel Documentation 1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/RebelToolbox/RebelDocumentation\n"
-"POT-Creation-Date: 2026-11-14 04:29+0000\n"
+"POT-Creation-Date: 2027-01-02 04:27+0000\n"
 "PO-Revision-Date: 2022-02-26 10:27+0000\n"
 "Last-Translator: Marko Mihajlović <creationsmarko@gmail.com>\n"
 "Language-Team: Serbian (latin) <https://hosted.weblate.org/projects/rebel-"
@@ -31307,9 +31307,10 @@ msgstr ""
 
 #: tutorials/3d/portals/rooms_and_portals_example.rst:25
 msgid ""
-"Create MeshInstances for the walls. Create more box meshes for this, then "
-"scale and position them. Be sure to leave an opening on one side. You will "
-"need to create two wall segments to do this on that side."
+"Create :ref:`MeshInstances<class_MeshInstance>` for the walls. Create more "
+"box meshes for this, then scale and position them. Be sure to leave an "
+"opening on one side. You will need to create two wall segments to do this on "
+"that side."
 msgstr ""
 
 #: tutorials/3d/portals/rooms_and_portals_example.rst:28
@@ -39554,7 +39555,7 @@ msgstr ""
 #: tutorials/audio/sync_with_audio.rst:22
 msgid ""
 "The problem, in the end, is not this slight delay but synchronizing graphics "
-"and audio for games that require it. Rebel Egnine includes some helpers to "
+"and audio for games that require it. Rebel Engine includes some helpers to "
 "obtain more precise playback timing."
 msgstr ""
 
@@ -78250,7 +78251,7 @@ msgid ""
 "can as a child of your current node."
 msgstr ""
 
-#: tutorials/scripting/nodes_and_scene_instances.rst:220
+#: tutorials/scripting/nodes_and_scene_instances.rst:219
 msgid ""
 "The advantage of this two-step process is you can keep a packed scene loaded "
 "and create new instances on the fly. For example, to quickly instance "
@@ -85937,13 +85938,9 @@ msgstr ""
 #: tutorials/shaders/your_first_shader/your_first_2d_shader.rst:23
 msgid ""
 ":doc:`CanvasItem </tutorials/shaders/shader_reference/canvas_item_shader>` "
-"shaders are used to draw all 2D"
-msgstr ""
-
-#: tutorials/shaders/your_first_shader/your_first_2d_shader.rst:24
-msgid ""
-"objects in Rebel Engine, while :doc:`Spatial </tutorials/shaders/"
-"shader_reference/spatial_shader>` shaders are used to draw all 3D objects."
+"shaders are used to draw all 2D objects in Rebel Engine, while :doc:`Spatial "
+"</tutorials/shaders/shader_reference/spatial_shader>` shaders are used to "
+"draw all 3D objects."
 msgstr ""
 
 #: tutorials/shaders/your_first_shader/your_first_2d_shader.rst:27
@@ -87600,7 +87597,7 @@ msgid ""
 "with an optional default value to retrieve each parameter, if specified by "
 "the user. For example ``[custom_fx spread=0.5 color=#FFFF00]test[/"
 "custom_fx]`` would have a float ``spread`` and Color ``color`` parameters in "
-"its ` `env`` Dictionary. See below for more usage examples."
+"its ``env`` Dictionary. See below for more usage examples."
 msgstr ""
 
 #: tutorials/ui/bbcode_in_richtextlabel.rst:251
